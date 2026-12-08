@@ -130,6 +130,36 @@
 		.chapter-rankings { margin-top: 26px; }
 		.chapter-rankings h2 { margin: 0 0 12px; color: var(--navy); font-family: "Space Grotesk", sans-serif; font-size: 2rem; }
 		.chapter-rankings p { margin: 0 0 16px; color: var(--muted); line-height: 1.6; }
+		.ranking-tabs {
+			display: inline-grid;
+			grid-template-columns: 1fr 1fr;
+			gap: 6px;
+			margin: 8px 0 18px;
+			padding: 5px;
+			background: #edf5ff;
+			border: 1px solid #dfeaf8;
+			border-radius: 12px;
+		}
+		.ranking-tab {
+			border: none;
+			border-radius: 8px;
+			padding: 11px 18px;
+			background: transparent;
+			color: var(--navy);
+			font-weight: 700;
+			cursor: pointer;
+		}
+		.ranking-tab.active {
+			background: var(--navy);
+			color: #ffffff;
+		}
+		.ranking-panel[hidden] { display: none; }
+		.ranking-panel h3 {
+			margin: 0 0 12px;
+			color: var(--navy);
+			font-family: "Space Grotesk", sans-serif;
+			font-size: 1.35rem;
+		}
 		footer {
 			display: flex;
 			justify-content: space-between;
@@ -143,6 +173,7 @@
 			nav { display: none; }
 			.site-header { padding: 16px 18px; }
 			.hero { padding: 30px 20px; }
+			.ranking-tabs { display: grid; width: 100%; }
 			th, td { padding: 14px 12px; }
 			footer { display: block; }
 		}
@@ -184,29 +215,65 @@
 		<section class="chapter-rankings" aria-label="Chapter rankings">
 			<h2>Chapter rankings</h2>
 			<p>Competition and event results, including States and Nationals status.</p>
-			<div class="table-wrap">
-				<table>
-					<thead>
-						<tr>
-							<th>Member</th>
-							<th>Event</th>
-							<th>States</th>
-							<th>Nationals</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr><td>Member 1</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-						<tr><td>Member 2</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-						<tr><td>Member 3</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-						<tr><td>Member 4</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-						<tr><td>Member 5</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-						<tr><td>Member 6</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-						<tr><td>Member 7</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-						<tr><td>Member 8</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-						<tr><td>Member 9</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-						<tr><td>Member 10</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
-					</tbody>
-				</table>
+			<div class="ranking-tabs" role="tablist" aria-label="FBLA division">
+				<button class="ranking-tab active" id="middleSchoolTab" type="button" role="tab" aria-selected="true" aria-controls="middleSchoolPanel" data-ranking-tab="middleSchoolPanel">Middle School</button>
+				<button class="ranking-tab" id="highSchoolTab" type="button" role="tab" aria-selected="false" aria-controls="highSchoolPanel" data-ranking-tab="highSchoolPanel">High School</button>
+			</div>
+
+			<div class="ranking-panel" id="middleSchoolPanel" role="tabpanel" aria-labelledby="middleSchoolTab">
+				<h3>Middle School rankings</h3>
+				<div class="table-wrap">
+					<table>
+						<thead>
+							<tr>
+								<th>Member</th>
+								<th>Event</th>
+								<th>States</th>
+								<th>Nationals</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr><td>Member 1</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 2</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 3</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 4</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 5</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 6</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 7</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 8</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 9</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 10</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+
+			<div class="ranking-panel" id="highSchoolPanel" role="tabpanel" aria-labelledby="highSchoolTab" hidden>
+				<h3>High School rankings</h3>
+				<div class="table-wrap">
+					<table>
+						<thead>
+							<tr>
+								<th>Member</th>
+								<th>Event</th>
+								<th>States</th>
+								<th>Nationals</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr><td>Member 1</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 2</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 3</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 4</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 5</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 6</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 7</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 8</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 9</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+							<tr><td>Member 10</td><td>TBD</td><td><span class="status tbd">TBD</span></td><td><span class="status tbd">TBD</span></td></tr>
+						</tbody>
+					</table>
+				</div>
 			</div>
 		</section>
 	</main>
@@ -215,6 +282,18 @@
 		<span>Manatee School for the Arts · FBLA</span>
 		<span>Palmetto, Florida</span>
 	</footer>
+	<script>
+		document.querySelectorAll('[data-ranking-tab]').forEach((tab) => {
+			tab.addEventListener('click', () => {
+				document.querySelectorAll('[data-ranking-tab]').forEach((otherTab) => {
+					const isActive = otherTab === tab;
+					otherTab.classList.toggle('active', isActive);
+					otherTab.setAttribute('aria-selected', String(isActive));
+					document.getElementById(otherTab.dataset.rankingTab).hidden = !isActive;
+				});
+			});
+		});
+	</script>
 	<script src="site-nav.js"></script>
 </body>
 </html>

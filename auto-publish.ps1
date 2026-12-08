@@ -21,7 +21,7 @@ function Publish-Site {
     $pending = git status --porcelain
     if (-not $pending) { return }
     $stamp = Get-Date -Format "yyyy-MM-dd h:mm tt"
-    git commit -m "Website update $stamp" | Out-Null
+    git commit -m "Website update $stamp" -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>" | Out-Null
     Write-Host "[$stamp] Changes found - publishing to live website..." -ForegroundColor Yellow
     $output = git push origin main 2>&1 | Out-String
     if ($LASTEXITCODE -eq 0) {
