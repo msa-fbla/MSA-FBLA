@@ -452,6 +452,26 @@
 			font-weight: 700;
 			color: var(--navy-deep);
 		}
+		.social-link-label {
+			display: inline-flex;
+			align-items: center;
+			gap: 10px;
+		}
+		.social-icon {
+			display: inline-grid;
+			width: 34px;
+			height: 34px;
+			place-items: center;
+			flex-shrink: 0;
+			border-radius: 10px;
+			background: #edf5ff;
+			color: var(--navy-deep);
+		}
+		.social-icon svg {
+			width: 20px;
+			height: 20px;
+			fill: currentColor;
+		}
 		.social-link strong { font-family: "Space Grotesk", sans-serif; font-size: 1.2rem; }
 		.social-link:hover { background: #fff6dc; border-color: #f1d67c; }
 
@@ -590,7 +610,7 @@
 			<a href="sponsor.html">Sponsor</a>
 			<a href="social.html">Social</a>
 		</nav>
-		<button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation">â˜°</button>
+		<button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation">&#9776;</button>
 		<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
 			<a href="index.html">Home</a>
 			<a href="mission.html">Mission</a>
@@ -634,7 +654,7 @@
 		<section class="feature-grid" aria-label="Core chapter values">
 			<article class="feature-card">
 				<div class="feature-card-inner">
-					<div class="feature-icon">âœ¦</div>
+					<div class="feature-icon" aria-hidden="true">&#10022;</div>
 					<h3>Leadership</h3>
 					<p>Build confidence through communication, responsibility, and serving as a role model for your peers.</p>
 				</div>
@@ -642,7 +662,7 @@
 			</article>
 			<article class="feature-card">
 				<div class="feature-card-inner">
-					<div class="feature-icon">â—Ž</div>
+					<div class="feature-icon" aria-hidden="true">&#9678;</div>
 					<h3>Innovation</h3>
 					<p>Develop creative, real-world problem solving and the courage to turn ideas into action.</p>
 				</div>
@@ -650,7 +670,7 @@
 			</article>
 			<article class="feature-card">
 				<div class="feature-card-inner">
-					<div class="feature-icon">â˜¼</div>
+					<div class="feature-icon" aria-hidden="true">&#9728;</div>
 					<h3>Service</h3>
 					<p>Serve our school and community while creating impact through meaningful engagement and action.</p>
 				</div>
@@ -675,7 +695,7 @@
 				</div>
 				<div class="info-card">
 					<div class="info-label">Hours</div>
-					<div class="hours">8:00 AM â€“ 5:00 PM</div>
+					<div class="hours">8:00am - 5:00pm</div>
 				</div>
 			</div>
 		</section>
@@ -686,16 +706,40 @@
 				<p>Keep up with leadership opportunities, events, and community projects.</p>
 			</div>
 			<div class="social-links">
-				<a class="social-link" href="https://www.facebook.com/MsaFBLA" target="_blank" rel="noopener">Facebook <strong>â†’</strong></a>
-				<a class="social-link" href="https://www.instagram.com/the_msa_fbla/" target="_blank" rel="noopener">Instagram <strong>â†’</strong></a>
-				<a class="social-link" href="mailto:themsafbla@msa.raeschools.org">Email <strong>â†’</strong></a>
+				<a class="social-link" href="https://www.facebook.com/MsaFBLA" target="_blank" rel="noopener">
+					<span class="social-link-label">
+						<span class="social-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-3.3 0-5 2-5 5v2H6v4h3v5h4v-5h3l1-4h-4V9c0-.7.3-1 1-1z"/></svg>
+						</span>
+						Facebook
+					</span>
+					<strong aria-hidden="true">&#8594;</strong>
+				</a>
+				<a class="social-link" href="https://www.instagram.com/the_msa_fbla/" target="_blank" rel="noopener">
+					<span class="social-link-label">
+						<span class="social-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 6.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+						</span>
+						Instagram
+					</span>
+					<strong aria-hidden="true">&#8594;</strong>
+				</a>
+				<a class="social-link" href="mailto:themsafbla@msa.raeschools.org">
+					<span class="social-link-label">
+						<span class="social-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm9 8 9-6H3l9 6zm0 2L3 9v8h18V9l-9 6z"/></svg>
+						</span>
+						Email
+					</span>
+					<strong aria-hidden="true">&#8594;</strong>
+				</a>
 			</div>
 		</section>
 
 	</main>
 
 	<footer>
-		<span>Manatee School for the Arts Â· FBLA</span>
+		<span>Manatee School for the Arts &middot; FBLA</span>
 		<span>Palmetto, Florida</span>
 	</footer>
 	<script src="site-nav.js"></script>
