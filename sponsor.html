@@ -266,6 +266,8 @@
 		.thank-you-panel p { max-width: 760px; margin: 0; color: rgba(255,255,255,.84); line-height: 1.7; }
 		.sponsor-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
 		.sponsor-list div { padding: 15px 16px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); color: var(--white); font-weight: 700; }
+		.sponsor-list a { color: var(--white); text-decoration: none; }
+		.sponsor-list a:hover { color: var(--gold-soft); text-decoration: underline; text-underline-offset: 3px; }
 		.sponsor-list span { display: block; margin-top: 4px; color: var(--gold-soft); font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
 		footer {
 			display: flex;
@@ -283,6 +285,7 @@
 			.card-grid { grid-template-columns: 1fr; }
 			.sponsor-form,
 			.sponsorship-levels { grid-template-columns: 1fr; }
+			.sponsor-list { grid-template-columns: 1fr; }
 			footer { display: block; padding: 20px 24px 28px; }
 			footer span { display: block; margin-top: 8px; }
 		}
@@ -408,10 +411,10 @@
 			<h2>Thank you to our sponsors.</h2>
 			<p>Your support helps MSA FBLA students compete, lead, serve, and grow. We are grateful to every business, family, and community partner investing in the future of our chapter.</p>
 			<div class="sponsor-list" aria-label="Sponsor list">
-				<div>Sponsor name<span>Add sponsor here</span></div>
-				<div>Sponsor name<span>Add sponsor here</span></div>
-				<div>Sponsor name<span>Add sponsor here</span></div>
-				<div>Sponsor name<span>Add sponsor here</span></div>
+				<div><a href="https://suncoastaquaventures.com/" target="_blank" rel="noopener">Suncoast Aqua Adventures</a><span>Community partner</span></div>
+				<div><a href="https://sarasotasignshop.com/" target="_blank" rel="noopener">Sarasota Sign Shop</a><span>Community partner</span></div>
+				<div><a href="https://three8thsandco.com/" target="_blank" rel="noopener">3/8 &amp; Co.</a><span>Community partner</span></div>
+				<div><a href="https://www.matthewguthrierealty.com/" target="_blank" rel="noopener">Matthew Guthrie &amp; Associates</a><span>Community partner</span></div>
 			</div>
 		</section>
 
