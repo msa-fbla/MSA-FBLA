@@ -230,7 +230,8 @@
 					<table>
 						<thead>
 							<tr>
-								<th>Member</th>
+								<th>First Name</th>
+								<th>Last Name</th>
 								<th>Grade</th>
 								<th>Event</th>
 								<th>Entry</th>
@@ -249,7 +250,8 @@
 					<table>
 						<thead>
 							<tr>
-								<th>Member</th>
+								<th>First Name</th>
+								<th>Last Name</th>
 								<th>Grade</th>
 								<th>Event</th>
 								<th>Entry</th>
@@ -317,7 +319,8 @@
 			const target = document.getElementById(targetId);
 			target.innerHTML = rankings.map((ranking) => `
 				<tr>
-					<td>${ranking.member}</td>
+					<td>${ranking.member.split(/\s+/).slice(0, -1).join(' ')}</td>
+					<td>${ranking.member.split(/\s+/).slice(-1)[0]}</td>
 					<td>${ranking.grade}</td>
 					<td>${ranking.event}</td>
 					<td>${ranking.entry || 'TBD'}</td>
